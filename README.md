@@ -56,6 +56,10 @@ No se incluye el catálogo Awesome Opus, clips de terceros, fuentes, música, ef
 
 Las cinco skills pasaron un validador de estructura. El script de voz pasó una prueba sintética de entrada, limpieza, detección de silencios, corte, masterización, entrega y rechazo de sobrescritura. Eso no valida la transcripción real con Whisper, la lectura de AUP3, la calidad perceptual ni el comportamiento de cada agente.
 
+## Relación con el taller
+
+Estas son las versiones genéricas. El [taller-videos](https://github.com/JustCarlos30/taller-videos) lleva en `.claude/skills/` sus propias variantes, atadas a su motor (MOTION.md, asset-vault, `tools/voz.py`). Si mejoras una regla aquí, decide aparte si aplica también allí; no son copias que se sincronicen.
+
 ## Licencia
 
 [MIT](LICENSE).
