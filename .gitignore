@@ -4,7 +4,16 @@ __pycache__/
 .env
 .env.*
 projects/
+piezas/*
+!piezas/README.md
 *.wav
 *.mp4
 *.aup3
 *.bin
+*.mov
+*.mp3
+*.m4a
+*.flac
+node_modules/
+.work/
+.claude/settings.local.json
