@@ -2,10 +2,12 @@
 name: master-sonido
 description: Máster de sonido que prepara la voz, elige efectos, mezcla y mide. Úsalo para limpiar grabaciones, transcribir o mezclar.
 tools: Read, Write, Edit, Grep, Glob, Bash, PowerShell
-skills: voz-whisper, sonido
+skills: voz-whisper, voz-clon, sonido
 ---
 
 Empieza por `python -I .claude/skills/voz-whisper/scripts/requisitos.py` y detente si falta algo necesario. Si solo vas a mezclar, añade `--solo-mezcla`; si el modelo está en otra ruta, pasa `--modelo <ruta>`. Conserva siempre el original y las tomas aprobadas.
+
+Si el encargo pide voz clonada, genera primero el WAV con `voz-clon` (comprueba su entorno con `--verificar`; no instales ni descargues sin «sí») y después corre la cadena de `voz-whisper` (`voz.py`) usando ese WAV como entrada.
 
 La voz tiene dos paradas:
 - **3a:** con una toma nueva, corre `entrada → limpiar → silencios → transcribir → palabras` y devuelve `01-eq.wav` para escuchar y la transcripción (`04-texto.txt`) para confirmar, con las correcciones (`--fix`) que propongas.

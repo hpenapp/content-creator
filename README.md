@@ -31,7 +31,7 @@ Hay dos skills de dirección: `/producir` (una pieza de video) y `/orquestar` (t
 
 | Ruta | Contenido |
 |---|---|
-| `.claude/skills/` | `producir`, `orquestar`, `cuestionar-guion`, `voz-whisper`, `referencias-opus`, `motion`, `sonido` |
+| `.claude/skills/` | `producir`, `orquestar`, `cuestionar-guion`, `voz-whisper`, `voz-clon`, `referencias-opus`, `motion`, `sonido` |
 | `.claude/agents/` | `ideas`, `guionista`, `editor-guion`, `director-visual`, `animador`, `master-sonido`, `control-calidad`, `ejecutor`, `revisor`, `auditor` |
 | `workflows/` | Recorridos, incluida la [orquestación dual](workflows/orquestacion-dual.md) |
 | `plantillas/` | Notas base, [encargo.md](plantillas/encargo.md) y [feedback.md](plantillas/feedback.md) |
@@ -42,7 +42,7 @@ Hay dos skills de dirección: `/producir` (una pieza de video) y `/orquestar` (t
 
 ## Requisitos
 
-Python 3.7+ con NumPy, FFmpeg/ffprobe, `whisper-cli` de [whisper.cpp](https://github.com/ggml-org/whisper.cpp) y un modelo GGML multilingüe. Para animar, Node y un proyecto Remotion. Para el trabajo dual Gemini + Claude, Orca (`orca`). Comprueba la parte de voz con (en Windows usa `python` o `py -3.12`, no `python3`):
+Python 3.7+ con NumPy, FFmpeg/ffprobe, `whisper-cli` de [whisper.cpp](https://github.com/ggml-org/whisper.cpp) y un modelo GGML multilingüe. Opcional, para clonación de voz local: [Qwen3-TTS](.claude/skills/voz-clon/SKILL.md) en un entorno aislado con GPU NVIDIA. Para animar, Node y un proyecto Remotion. Para el trabajo dual Gemini + Claude, Orca (`orca`). Comprueba la parte de voz con (en Windows usa `python` o `py -3.12`, no `python3`):
 
 ```bash
 python -I .claude/skills/voz-whisper/scripts/requisitos.py

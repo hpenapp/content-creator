@@ -6,7 +6,7 @@ Responde en español. Las reglas de conversación y criterio están en @AGENTS.m
 
 | Ruta | Qué hay |
 |---|---|
-| `.claude/skills/` | Cómo se hace cada cosa (`producir` coordina una pieza; `orquestar`, el trabajo dual) |
+| `.claude/skills/` | Cómo se hace cada cosa (`producir` coordina una pieza; `orquestar`, el trabajo dual; `voz-clon`, la voz clonada local) |
 | `.claude/agents/` | El equipo que ejecuta tareas delegadas |
 | `workflows/` | Recorridos por etapa |
 | `plantillas/` | `guion.md`, `sketchbook.md`, `estado.md`, `encargo.md`, `feedback.md` |
