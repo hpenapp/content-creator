@@ -34,8 +34,10 @@ Hay dos skills de dirección: `/producir` (una pieza de video) y `/orquestar` (t
 | `.claude/skills/` | `producir`, `orquestar`, `cuestionar-guion`, `voz-whisper`, `voz-clon`, `referencias-opus`, `motion`, `sonido` |
 | `.claude/agents/` | `ideas`, `guionista`, `editor-guion`, `director-visual`, `animador`, `master-sonido`, `control-calidad`, `ejecutor`, `revisor`, `auditor` |
 | `workflows/` | Recorridos, incluida la [orquestación dual](workflows/orquestacion-dual.md) |
-| `plantillas/` | Notas base, [encargo.md](plantillas/encargo.md) y [feedback.md](plantillas/feedback.md) |
-| `docs/` | Módulos y criterios |
+| `plantillas/` | Notas base, [encargo.md](plantillas/encargo.md), [feedback.md](plantillas/feedback.md) y [plan.md](plantillas/plan.md) |
+| `docs/` | Módulos, criterios y [reglas del plan a largo plazo](docs/plan-largo-plazo.md) |
+| `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` | Entrada para cada IA |
+| `ORQUESTACION.md` | Estado del trabajo en el repositorio |
 | `scripts/validar_repo.py` | Validador de integridad del repositorio |
 | `piezas/<slug>/` | Notas de cada video y, con `/producir`, `estado.md` (git las ignora; solo piezas/README.md se versiona) |
 | `projects/<slug>/` | Código, audio, brief de motion y exports (git lo ignora) |

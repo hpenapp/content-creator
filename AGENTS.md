@@ -2,6 +2,10 @@
 
 Lee [docs/modulos.md](docs/modulos.md) y solo el workflow que corresponda al encargo. Este espacio coordina pensamiento, preparación y producción; no ejecuta todas las etapas por defecto, salvo que se invoque `/producir`.
 
+## Plan a largo plazo
+
+Al iniciar, lee [docs/plan-largo-plazo.md](docs/plan-largo-plazo.md) y, si existe, `projects/plan-largo-plazo.md` (privado). Leerlo no autoriza a ejecutarlo: atiende lo pedido. Al cerrar un avance o una decisión del autor, regístralo según esas reglas.
+
 ## Conversación y criterio
 
 - Empieza por lo que el autor quiere contar y cómo lo cuenta. Conserva observaciones, comparativos, humor y voz coloquial. No inventes vivencias, arcos de fracaso, moralejas ni necesidades del espectador.

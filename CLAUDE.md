@@ -9,11 +9,13 @@ Responde en español. Las reglas de conversación y criterio están en @AGENTS.m
 | `.claude/skills/` | Cómo se hace cada cosa (`producir` coordina una pieza; `orquestar`, el trabajo dual; `voz-clon`, la voz clonada local) |
 | `.claude/agents/` | El equipo que ejecuta tareas delegadas |
 | `workflows/` | Recorridos por etapa |
-| `plantillas/` | `guion.md`, `sketchbook.md`, `estado.md`, `encargo.md`, `feedback.md` |
+| `plantillas/` | `guion.md`, `sketchbook.md`, `estado.md`, `encargo.md`, `feedback.md`, `plan.md` |
 | `scripts/validar_repo.py` | Validador de integridad del repo: `python -I -B scripts/validar_repo.py` |
 | `piezas/<slug>/` | Notas de cada video; `estado.md` solo con `/producir` (git las ignora; solo piezas/README.md se versiona) |
 | `projects/<slug>/` | Proyecto técnico, brief de motion, audio y exports (git lo ignora) |
-| `docs/` | Módulos y bases de los criterios de guion |
+| `docs/` | Módulos, bases de los criterios de guion y reglas del plan a largo plazo |
+| `projects/plan-largo-plazo.md` | Plan concreto (git lo ignora); se lee al iniciar según [docs/plan-largo-plazo.md](docs/plan-largo-plazo.md) |
+| `ORQUESTACION.md` | Estado del trabajo en el propio repo; público, sin datos privados |
 
 `<slug>` (minúsculas, números y guiones: `[a-z0-9-]`) es el nombre de trabajo que comparten `piezas/` y `projects/`. Un proyecto externo se anota en `piezas/<slug>/estado.md`.
 
