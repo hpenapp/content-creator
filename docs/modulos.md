@@ -2,7 +2,7 @@
 
 Un espacio para pensar, preparar y producir videos cortos por módulos, conversando con un agente. No hace falta recorrer todas las etapas: entras por la que necesitas.
 
-Los módulos funcionan con cualquier agente que lea Markdown (Claude Code, Antigravity/Gemini, OpenCode u otro). `/producir` (el recorrido completo con paradas), `/orquestar` y los agentes de `.claude/agents/` requieren Claude Code. Para el trabajo dual Gemini + Claude vía Orca, ver [workflows/orquestacion-dual.md](../workflows/orquestacion-dual.md).
+Los módulos funcionan con cualquier agente que lea Markdown (Claude Code, Antigravity/Gemini, OpenCode u otro). `/producir` (el recorrido completo con paradas) y los agentes de `.claude/agents/` requieren Claude Code. Para el trabajo dual Gemini + Claude vía Orca, ver `~/.claude/reglas/orquestacion-dual.md` y `/orquestar` (globales).
 
 ## Entrar por lo que necesitas
 
@@ -14,7 +14,7 @@ Los módulos funcionan con cualquier agente que lea Markdown (Claude Code, Antig
 | «Clonar voz para un guion» | Skill [voz-clon](../.claude/skills/voz-clon/SKILL.md) (en `.claude/skills/`) y después voz-whisper | El autor escucha y valida su voz clonada |
 | «Abramos el sketchbook» | [Sketchbook visual](../workflows/sketchbook-visual.md): alternativas, secuencias y cuadros clave en el chat | Diseño elegido; puede quedarse como boceto |
 | «Produzcamos estas secuencias» | [Producción](../workflows/produccion.md) con las skills motion y sonido | Vista previa; render cuando lo solicites |
-| «Trabajen en pareja Gemini y Claude…» | [Orquestación dual (Gemini + Claude)](../workflows/orquestacion-dual.md), con [encargo.md](../plantillas/encargo.md) y [feedback.md](../plantillas/feedback.md) | Dictamen y verificación; tras 2 rondas sin acuerdo, decide el autor |
+| «Trabajen en pareja Gemini y Claude…» | Orquestación dual (Gemini + Claude): `~/.claude/reglas/orquestacion-dual.md`, con `~/.claude/plantillas/encargo.md` y `~/.claude/plantillas/feedback.md` | Dictamen y verificación; tras 2 rondas sin acuerdo, decide el autor |
 | «Sigue con el plan» / «¿En qué vamos?» | [Plan a largo plazo](plan-largo-plazo.md) | Siguiente hito o la aprobación que falte |
 
 Un recorrido posible es **idea → voz → sketchbook → producción**, pero también valen **voz lista → sketchbook** o **corrección → export**. Los tiempos de un boceto se ajustan al cerrar la voz.

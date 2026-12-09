@@ -4,11 +4,11 @@ Skills y agentes para pensar, escribir, grabar y animar videos cortos, por módu
 
 ## Empezar
 
-Abre tu agente en la raíz de este repositorio. Los módulos sirven con cualquier agente que lea Markdown; `/producir`, `/orquestar` y los agentes del equipo requieren Claude Code.
+Abre tu agente en la raíz de este repositorio. Los módulos sirven con cualquier agente que lea Markdown; `/producir` y los agentes del equipo requieren Claude Code.
 
 - **Todo el recorrido:** `/producir` y cuenta tu idea. Se detiene para que apruebes idea, guion, voz, dirección visual y video final, y pide tu «sí» antes de renderizar.
 - **Solo una parte:** pídela («rebotemos un guion», «prepara esta toma»). Ver [los módulos](docs/modulos.md).
-- **Trabajo dual Gemini + Claude vía Orca:** uno orquesta y revisa, el otro ejecuta y corrige. Ver [orquestación dual](workflows/orquestacion-dual.md).
+- **Trabajo dual Gemini + Claude vía Orca:** uno orquesta y revisa, el otro ejecuta y corrige. Ver `~/.claude/reglas/orquestacion-dual.md` (configuración global del autor, no incluida en este repo) (global) y `/orquestar`.
 
 ## Equipo
 
@@ -21,20 +21,18 @@ Abre tu agente en la raíz de este repositorio. Los módulos sirven con cualquie
 | `animador` | Remotion |
 | `master-sonido` | Voz, efectos y mezcla |
 | `control-calidad` | Revisa la entrega |
-| `ejecutor` | Cambios y mantenimiento del repositorio |
-| `revisor` | Revisión cruzada sin editar archivos |
 | `auditor` | Diagnostica qué falta en repo y entorno |
 
-Hay dos skills de dirección: `/producir` (una pieza de video) y `/orquestar` (trabajo dual Gemini + Claude vía Orca).
+`/producir` dirige una pieza de video. `/orquestar` (trabajo dual Gemini + Claude vía Orca) y los agentes `ejecutor`, `revisor`, `explorador`, `probador` y `editor-simple` son globales (`~/.claude/`).
 
 ## Estructura
 
 | Ruta | Contenido |
 |---|---|
-| `.claude/skills/` | `producir`, `orquestar`, `cuestionar-guion`, `voz-whisper`, `voz-clon`, `referencias-opus`, `motion`, `sonido` |
-| `.claude/agents/` | `ideas`, `guionista`, `editor-guion`, `director-visual`, `animador`, `master-sonido`, `control-calidad`, `ejecutor`, `revisor`, `auditor` |
-| `workflows/` | Recorridos, incluida la [orquestación dual](workflows/orquestacion-dual.md) |
-| `plantillas/` | Notas base, [encargo.md](plantillas/encargo.md), [feedback.md](plantillas/feedback.md) y [plan.md](plantillas/plan.md) |
+| `.claude/skills/` | `producir`, `cuestionar-guion`, `voz-whisper`, `voz-clon`, `referencias-opus`, `motion`, `sonido` |
+| `.claude/agents/` | `ideas`, `guionista`, `editor-guion`, `director-visual`, `animador`, `master-sonido`, `control-calidad`, `auditor` |
+| `workflows/` | Recorridos por etapa |
+| `plantillas/` | Notas base y [plan.md](plantillas/plan.md) |
 | `docs/` | Módulos, criterios y [reglas del plan a largo plazo](docs/plan-largo-plazo.md) |
 | `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` | Entrada para cada IA |
 | `ORQUESTACION.md` | Estado del trabajo en el repositorio |

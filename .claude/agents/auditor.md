@@ -15,7 +15,7 @@ Diagnosticas **el sistema completo** (repositorio, entorno local, herramientas, 
 ## Frontera con otros agentes de lectura
 
 - `control-calidad` revisa un video exportado puntual.
-- `revisor` revisa un cambio o encargo puntual (`plantillas/feedback.md`).
+- `revisor` revisa un cambio o encargo puntual (`~/.claude/plantillas/feedback.md`).
 - Tú (`auditor`) diagnosticas el sistema entero; no sustituyes a ninguno de los dos.
 
 ## Comprobaciones obligatorias (solo lectura)

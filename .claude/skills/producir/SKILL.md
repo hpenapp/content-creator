@@ -29,7 +29,7 @@ Antes de Voz o de producción, acuerda el proyecto técnico. Si es nuevo y usar�
 
 `estado.md` lo escribes solo tú: actualízalo al cerrar cada etapa y cada parada.
 
-En modo dual (`Gemini + Claude`), sigue `workflows/orquestacion-dual.md` para ejecutar las etapas con el modelo contrario y rondas de feedback cruzado. Las paradas y el escritor único no cambian.
+En modo dual (`Gemini + Claude`), sigue `~/.claude/reglas/orquestacion-dual.md` para ejecutar las etapas con el modelo contrario y rondas de feedback cruzado. Las paradas y el escritor único no cambian.
 
 En cada parada, termina tu turno y espera. El silencio o un «me gusta» sobre una parte no aprueban el resto.
 

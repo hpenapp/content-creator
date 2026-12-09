@@ -28,6 +28,17 @@ Al iniciar, lee [docs/plan-largo-plazo.md](docs/plan-largo-plazo.md) y, si exist
 
 Las skills de `.claude/skills/` cubren guion, referencias, voz, motion y sonido; `producir` coordina el recorrido completo y delega en los agentes de `.claude/agents/`. Si el proyecto de video tiene sus propias instrucciones, léelas y respétalas antes de actuar. No renderices ni publiques por el mero hecho de conversar.
 
-## Orquestación dual (Gemini + Claude)
+## Orquestación dual
 
-Este repositorio admite trabajo dual entre **Gemini/Antigravity y Claude** según [workflows/orquestacion-dual.md](workflows/orquestacion-dual.md): uno orquesta y revisa, el otro ejecuta y aplica el feedback. Usa alcances disjuntos, [plantillas/encargo.md](plantillas/encargo.md) para encargar, [plantillas/feedback.md](plantillas/feedback.md) para dictaminar y `python -I -B scripts/validar_repo.py` para validar.
+La forma de trabajar con orquestador y workers es global: `~/.claude/reglas/orquestacion-dual.md` y `/orquestar`.
+Aquí: los agentes de dominio de `.claude/agents/` y el validador `python -I -B scripts/validar_repo.py --estricto`.
+
+## Proyecto y estructura
+
+- Instrucciones, skills y agentes para producir videos cortos en español (guion, voz, motion, sonido y publicación). Sin código de aplicación ni dependencias propias.
+- Intocables sin un «sí» del autor: `piezas/` y `projects/` (privados, git los ignora), los exports aprobados y `projects/publicacion/cola.json`.
+
+## Comandos
+
+- Instalar: nada para validar (Python 3 del sistema). Las dependencias de voz y audio, solo con el comando mostrado antes y un «sí» del autor.
+- Validar (pruebas y lint): `python -I -B scripts/validar_repo.py --estricto`.
