@@ -4,6 +4,7 @@ __pycache__/
 .env
 .env.*
 projects/
+/out/
 piezas/*
 !piezas/README.md
 *.wav

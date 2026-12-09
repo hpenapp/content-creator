@@ -15,6 +15,7 @@ Público y versionado: solo trabajo del propio repositorio, sin datos privados. 
 | Plan concreto privado | completado | `projects/plan-largo-plazo.md` (fuera de git) |
 | Revisión independiente | completado | Aprobado en ronda 2 |
 | Commit local | completado | Incluido en este commit; sin `git push` |
+| Ignorar salidas locales (`/out/`) | completado | Revisión independiente aprobada; `validar_repo.py --estricto`: 0 fallos, 0 avisos; `git ls-files out` vacío; commit local sin `git push` |
 
 ## Revisión independiente
 
@@ -25,3 +26,4 @@ Público y versionado: solo trabajo del propio repositorio, sin datos privados. 
 
 - Nuevos: `docs/plan-largo-plazo.md`, `plantillas/plan.md`, `GEMINI.md`, `ORQUESTACION.md`.
 - Conexiones: `AGENTS.md`, `CLAUDE.md`, `README.md`, `docs/modulos.md`.
+- Protección: `.gitignore` excluye `/out/`, salidas locales no versionadas.
