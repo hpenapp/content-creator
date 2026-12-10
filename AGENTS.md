@@ -28,6 +28,21 @@ Al iniciar, lee [docs/plan-largo-plazo.md](docs/plan-largo-plazo.md) y, si exist
 
 Las skills de `.claude/skills/` cubren guion, referencias, voz, motion y sonido; `producir` coordina el recorrido completo y delega en los agentes de `.claude/agents/`. Si el proyecto de video tiene sus propias instrucciones, léelas y respétalas antes de actuar. No renderices ni publiques por el mero hecho de conversar.
 
+### Salida final de cada episodio
+
+El autor publica con una app externa que lee `out/` en la raíz del repo (git lo ignora). Renderiza ahí directamente, sin copiar desde otra carpeta:
+
+```text
+out/<NNN>-<slug>/<NNN>-<slug>-v<N>.mp4
+out/<NNN>-<slug>/portada-<NNN>-<slug>-1080x1920.png
+out/<NNN>-<slug>/publicacion.md
+```
+
+- `NNN`: número de episodio con tres dígitos (`001`, `010`, `120`); no se repite. `slug`: `[a-z0-9-]`.
+- Cada corrección sube `N`; nunca sobrescribas una versión anterior.
+- `publicacion.md`: título de YouTube; texto y hashtags para YouTube, Facebook, Instagram y TikTok; si es contenido para niños; si requiere etiqueta de IA.
+- No escribas `projects/publicacion/cola.json` ni `projects/publicacion/bitacora.jsonl`. No publiques ni programes nada.
+
 ## Orquestación dual
 
 La forma de trabajar con orquestador y workers es global: `~/.claude/reglas/orquestacion-dual.md` y `/orquestar`.
@@ -36,7 +51,7 @@ Aquí: los agentes de dominio de `.claude/agents/` y el validador `python -I -B 
 ## Proyecto y estructura
 
 - Instrucciones, skills y agentes para producir videos cortos en español (guion, voz, motion, sonido y publicación). Sin código de aplicación ni dependencias propias.
-- Intocables sin un «sí» del autor: `piezas/` y `projects/` (privados, git los ignora), los exports aprobados y `projects/publicacion/cola.json`.
+- Intocables sin un «sí» del autor: `piezas/` y `projects/` (privados, git los ignora), los exports aprobados y `out/`. `projects/publicacion/cola.json` y `bitacora.jsonl` no se escriben.
 
 ## Comandos
 
