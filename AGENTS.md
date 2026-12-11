@@ -41,6 +41,8 @@ out/<NNN>-<slug>/publicacion.md
 - `NNN`: número de episodio con tres dígitos (`001`, `010`, `120`); no se repite. `slug`: `[a-z0-9-]`.
 - Cada corrección sube `N`; nunca sobrescribas una versión anterior.
 - `publicacion.md`: título de YouTube; texto y hashtags para YouTube, Facebook, Instagram y TikTok; si es contenido para niños; si requiere etiqueta de IA.
+- Confirmación: solo cuando el autor confirme un episodio como terminado, añade o actualiza en la lista inicial de su `publicacion.md` la línea `- Confirmado: sí` (exactamente así, con tilde; la app solo reconoce esa forma) y, solo si el autor da fecha y hora, `- Salida: AAAA-MM-DD HH:MM`. Sin confirmación, no escribas la línea o déjala como `- Confirmado: no`. No muevas ni copies archivos para esto.
+- No edites otros repositorios (tampoco los de publicación).
 - No escribas `projects/publicacion/cola.json` ni `projects/publicacion/bitacora.jsonl`. No publiques ni programes nada.
 
 ## Orquestación dual
