@@ -33,6 +33,19 @@ Recursos y procedencia:
 Relación con las secuencias vecinas:
 Tiempo aproximado; frames solo cuando esté fijada la voz:
 
+## Hoja de sonido
+
+Se llena cuando la voz ya está fijada (usa los tiempos por palabra). Una fila por efecto; cuenta los efectos y quita los que no aportan.
+
+| Escena | Entra en (palabra · tiempo) | Qué es | Carácter | Papel (protagonista / apoyo / fondo) | Volumen frente a la voz | ¿Lo dice la voz o es efecto? |
+|---|---|---|---|---|---|---|
+| S01 | | | | | | |
+
+- Un protagonista por escena que cuente algo, en una pausa o justo antes de la palabra que ilustra.
+- Onomatopeya dicha por la voz: el efecto va en capa sin taparla; anota si entra antes, debajo o después.
+- Efectos bajo la voz; los protagonistas suben en pausas de al menos 0.25 s.
+- Remate sin voz (gag): un sonido protagonista claro con preparación, fallo o golpe y reacción.
+
 ## Decisiones de la última ronda
 
 Elegido:

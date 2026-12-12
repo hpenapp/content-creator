@@ -7,7 +7,7 @@ description: Selecciona efectos de una biblioteca local y ajusta mezcla y sincro
 
 Identifica el video, fps, duración y biblioteca disponible. Esta skill no incluye audios. Usa la biblioteca autorizada del usuario y respeta las reglas del proyecto sobre su origen (por ejemplo, una carpeta o script obligatorio). No inventes rutas ni presupongas que existe un script.
 
-1. Fija primero eventos visuales y narrativos. Elige efectos por causa perceptible o intención narrativa; evita ruido por cada palabra. Un ambiente continuo puede ser intencional.
+1. Fija primero eventos visuales y narrativos y escribe la hoja de sonido del sketchbook (sección «Hoja de sonido» de `plantillas/sketchbook.md`): qué cuenta cada efecto, en qué palabra entra, carácter y papel. Elige efectos por causa perceptible o intención narrativa; evita ruido por cada palabra. Menos efectos y más claros: cuenta cuántos hay antes y después. Un ambiente continuo puede ser intencional. La fuente del efecto importa menos que este diseño.
 2. Busca candidatos en el catálogo disponible. Nombres y etiquetas no prueban cómo suenan: preescucha antes de elegir. Si no puedes escuchar, presenta la selección como provisional.
 3. Copia solo los recursos usados a la carpeta del proyecto. Conserva la biblioteca original y documenta origen, licencia y cambios. No redistribuyas packs comprados por el hecho de tenerlos localmente.
 4. Alinea el ataque o pico del efecto con el impacto, no necesariamente el inicio del archivo. Calcula inicio = cuadro del impacto / fps − tiempo del pico. Si resulta negativo, ajusta el montaje o recorta una copia sin destruir el original. Respeta las colas y evita clics de corte.
@@ -28,5 +28,6 @@ Valores iniciales si el proyecto no fija otros. No son una norma de plataforma y
 | True peak | −1 dBTP o menos |
 | Música bajo voz | unos 18 a 24 dB por debajo de la voz |
 | Efectos | por debajo de la voz; súbelos solo en un remate sin habla |
+| Ducking | los efectos protagonistas suben en pausas de voz de 0.25 s o más y bajan bajo la voz |
 
 Si no hay biblioteca autorizada, entrega la lista de eventos sonoros (tiempo, intención y tipo de efecto) y déjalos pendientes.
