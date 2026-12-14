@@ -13,6 +13,7 @@ Intención y frases del autor. Qué le interesa del asunto y qué debe aportar l
 - Proyecto técnico: `projects/<slug>/` o ruta externa, solo cuando exista.
 - Dirección visual: decisiones aplicables a esta pieza.
 - Conservar: recursos, secuencias o elecciones ya cerradas.
+- Fondo y portada: imagen pintada 9:16 vacía (B1, reutilizable en video y portada; anotar hábitat, horizonte y tercio superior despejado) o SVG; portadas con protagonista generado (B2) solo como opción puntual con revisión manual.
 
 ## Secuencias
 

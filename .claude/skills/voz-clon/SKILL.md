@@ -29,6 +29,8 @@ Los pesos no vienen con `qwen-tts`: **la primera generación los descarga de Hug
 ## Flujo para cualquier pieza
 
 1. **Muestra (una sola, reutilizable):** guarda 10–20 s limpios del autor en `projects/voces/<nombre>.wav` y su transcripción literal en `projects/voces/<nombre>.txt` (UTF-8). Todo dentro de `projects/`, que git ignora.
+
+   `Qwen3-TTS-12Hz-1.7B-Base` clona tanto el **timbre** como la **energía, el ritmo y la expresividad** de `<nombre>.wav`: una muestra plana o de guía neutra da tomas planas. Graba la muestra con tu voz en el tono narrativo y cálido que busca la serie (p. ej., cuentacuentos expresivo; mismo criterio si usas una muestra sintética propia aprobada por el autor) y reemplaza una referencia aprobada solo con un «sí» explícito y tras respaldarla.
 2. **Toma cruda:** escribe el texto aprobado, solo lo que se dice (sin títulos ni acotaciones), en `projects/<slug>/.work/guion-voz.txt` y genera:
 
 ```powershell

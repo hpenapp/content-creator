@@ -24,6 +24,8 @@ No hagas que el autor rellene todos los campos antes de poder pensar. Si falta u
 
 Antes de animar, acordar lo necesario de tipografía, roles del color, materialidad, encuadres y subtítulos. Usar las decisiones vigentes de la pieza; las referencias históricas no obligan a recuperar un fondo descartado o poner rostro en todo.
 
+En un estilo híbrido con fondo pintado, conviene definir si el fondo sale de una imagen Gen AI `9:16` vacía (B1, reutilizable en video y portada): anotar hábitat, altura del horizonte y tercio superior despejado para texto, con SVG como respaldo. Personajes, texto y rigor anatómico se mantienen en código. Una portada con protagonista generado (B2) es opcional y requiere revisión visual manual de anatomía y zonas seguras.
+
 ## Verlo aquí mismo
 
 Un boceto textual rápido sirve para distribuir elementos. Cuando la decisión depende del aspecto, generar y mostrar cuadros visuales quietos con texto real: esquemas SVG/HTML para composición o imágenes cuando el material lo requiera. Guardar los bocetos junto al sketchbook y mostrarlos con las herramientas de imagen disponibles; no limitar la revisión a pedir que el autor imagine párrafos. Si el entorno no permite mostrar una imagen, explicar el límite y entregar el esquema/archivo disponible.

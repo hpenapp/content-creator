@@ -24,6 +24,16 @@ Lee primero la estructura existente y sus comandos de proyecto. Calcula animaci�
 
 Recursos locales referenciados con `staticFile()`. Registra procedencia y licencias. Si adoptas una técnica de referencia, describe qué adaptaste; no atribuyas la calidad o viralidad a una herramienta por sí sola.
 
+## Fondos ilustrados con Gen AI (B1)
+
+Para un estilo híbrido (fondo pictórico y personajes 2D), el fondo puede generarse como una imagen vertical `9:16` vacía —sin protagonista, otros personajes, texto ni marca de agua— siguiendo la referencia de estilo del proyecto (p. ej., con un worker de Orca `--agent antigravity` y generación nativa de imágenes). Respeta la altura del horizonte y el tercio superior despejado definidos en el sketchbook.
+
+- Reutiliza el mismo PNG en todo el video y la portada. Cárgalo en local con `staticFile()` mediante un componente determinista por frame (p. ej., `FondoPintado` en una carpeta común del proyecto, con deriva suave, `zoom` y tinte de luz).
+- Para un lote ya aprobado de varios episodios, genera por lotes de hábitats y guarda una biblioteca local compartida para reutilizar biomas. Sin acceso o cuota, usa un hábitat compatible o un fondo SVG como respaldo.
+- Mantén en Remotion/SVG los personajes animados por piezas, los testigos recurrentes, la tipografía y los subtítulos: preserva rigging, sincronía y rigor anatómico.
+- Una portada ilustrada completa con protagonista generado (B2) es solo una opción puntual; antes de adoptarla, revisa a ojo la anatomía, que no haya texto ni marca de agua y que el tercio superior quede despejado.
+- Registra la procedencia y mantén la divulgación de IA en `publicacion.md` cuando corresponda.
+
 ## Revisar
 
 Revisa inicio, momento explicativo y final de cada escena y reproduce el tramo completo: las imágenes quietas no prueban legibilidad temporal. Comprueba continuidad, subtítulos y una sola pista de voz. Ejecuta los chequeos definidos por el proyecto. Renderiza cuando se solicite; mide audio y revisa el archivo final, no solo la vista previa. Informa qué viste, qué escuchaste y qué queda pendiente.
