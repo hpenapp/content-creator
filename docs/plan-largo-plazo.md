@@ -21,7 +21,7 @@ La última instrucción explícita del autor manda sobre todo. Después, cada da
 | Estándar editorial, visual y de voz de una serie | Su pauta en `projects/` |
 | Aprobaciones de una pieza | `piezas/<slug>/estado.md`, si existe |
 | Estado y fecha de publicación | El registro de publicación que indique el plan |
-| Trabajo en el propio repositorio | `ORQUESTACION.md` |
+| Trabajo en el propio repositorio | `PLAN.md` |
 | Qué pasó en una sesión | `projects/sesion-<fecha>-<tema>.md` (historial, no manda) |
 
 - Enlaza la casa del dato; no lo copies. Si hace falta un resumen, ponle fecha.
@@ -57,7 +57,7 @@ Al lograr un avance, tomar el autor una decisión o cerrar la sesión:
 
 ## Privacidad
 
-- En archivos versionados, commits y PR: sin marcas, cuentas, credenciales, enlaces o IDs de publicaciones, guiones ni rutas personales. Tampoco en `ORQUESTACION.md`.
+- En archivos versionados, commits y PR: sin marcas, cuentas, credenciales, enlaces o IDs de publicaciones, guiones ni rutas personales. Tampoco en `PLAN.md`.
 - Cita `projects/` y `piezas/<slug>/` como código, no como enlace: no existen en un clon limpio.
 - Las credenciales no se guardan ni en el plan.
 

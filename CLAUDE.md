@@ -16,7 +16,7 @@ Responde en español. Las reglas de conversación y criterio están en @AGENTS.m
 | `out/<NNN>-<slug>/` | Salida final por episodio: video `-v<N>`, portada y `publicacion.md` (git lo ignora; ver AGENTS.md, «Salida final») |
 | `docs/` | Módulos, bases de los criterios de guion y reglas del plan a largo plazo |
 | `projects/plan-largo-plazo.md` | Plan concreto (git lo ignora); se lee al iniciar según [docs/plan-largo-plazo.md](docs/plan-largo-plazo.md) |
-| `ORQUESTACION.md` | Estado del trabajo en el propio repo; público, sin datos privados |
+| `PLAN.md` | Estado del trabajo en el propio repo; público, sin datos privados |
 
 `<slug>` (minúsculas, números y guiones: `[a-z0-9-]`) es el nombre de trabajo que comparten `piezas/` y `projects/`. Un proyecto externo se anota en `piezas/<slug>/estado.md`.
 

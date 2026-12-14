@@ -35,7 +35,7 @@ Abre tu agente en la raíz de este repositorio. Los módulos sirven con cualquie
 | `plantillas/` | Notas base y [plan.md](plantillas/plan.md) |
 | `docs/` | Módulos, criterios y [reglas del plan a largo plazo](docs/plan-largo-plazo.md) |
 | `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` | Entrada para cada IA |
-| `ORQUESTACION.md` | Estado del trabajo en el repositorio |
+| `PLAN.md` | Estado del trabajo en el repositorio |
 | `scripts/validar_repo.py` | Validador de integridad del repositorio |
 | `piezas/<slug>/` | Notas de cada video y, con `/producir`, `estado.md` (git las ignora; solo piezas/README.md se versiona) |
 | `projects/<slug>/` | Código, audio, brief de motion y exports (git lo ignora) |
