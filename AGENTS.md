@@ -26,7 +26,7 @@ Al iniciar, lee [docs/plan-largo-plazo.md](docs/plan-largo-plazo.md) y, si exist
 
 ## Producción
 
-Las skills de `.claude/skills/` cubren guion, referencias, voz, motion y sonido; `producir` coordina el recorrido completo y delega en los agentes de `.claude/agents/`. Si el proyecto de video tiene sus propias instrucciones, léelas y respétalas antes de actuar. No renderices ni publiques por el mero hecho de conversar.
+Las skills de `.claude/skills/` cubren guion, referencias, voz, motion y sonido; `producir` coordina el recorrido completo y delega en los agentes de `.claude/agents/`. `humanizer` (en `.claude/skills/`) es obligatoria en guiones aún no hechos, antes de la voz, y en textos de publicación con fecha de salida desde 2026-12-16 (Ep. 9+). Si el proyecto de video tiene sus propias instrucciones, léelas y respétalas antes de actuar. No renderices ni publiques por el mero hecho de conversar.
 
 ### Salida final de cada episodio
 

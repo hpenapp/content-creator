@@ -10,6 +10,7 @@ Los módulos funcionan con cualquier agente que lea Markdown (Claude Code, Antig
 |---|---|---|
 | «Traigo esta idea…» / «Rebotemos un guion…» | [Ideas y guion](../workflows/ideas-y-guion.md): conversar, encontrar el asunto y probar un recorrido | Mapa de la idea; guion completo cuando lo pidas |
 | «Revisa / destroza este guion» | Skill [cuestionar-guion](../.claude/skills/cuestionar-guion/SKILL.md) | Veredicto y cambios prioritarios |
+| «Que no suene a IA» (guion nuevo o textos de publicación) | Skill [humanizer](../.claude/skills/humanizer/SKILL.md): guiones nuevos antes de la voz y textos de `publicacion.md` | Texto natural, con datos y matices intactos |
 | «Prepara esta grabación» | [Voz y subtítulos](../workflows/voz-y-subtitulos.md) con la skill voz-whisper | Voz y palabras verificadas; subtítulos si los pides |
 | «Clonar voz para un guion» | Skill [voz-clon](../.claude/skills/voz-clon/SKILL.md) (en `.claude/skills/`) y después voz-whisper | El autor escucha y valida su voz clonada |
 | «Abramos el sketchbook» | [Sketchbook visual](../workflows/sketchbook-visual.md): alternativas, secuencias y cuadros clave en el chat | Diseño elegido; puede quedarse como boceto |
