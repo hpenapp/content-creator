@@ -13,6 +13,9 @@ Los módulos funcionan con cualquier agente que lea Markdown (Claude Code, Antig
 | «Que no suene a IA» (guion nuevo o textos de publicación) | Skill [humanizer](../.claude/skills/humanizer/SKILL.md): guiones nuevos antes de la voz y textos de `publicacion.md` | Texto natural, con datos y matices intactos |
 | «Prepara esta grabación» | [Voz y subtítulos](../workflows/voz-y-subtitulos.md) con la skill voz-whisper | Voz y palabras verificadas; subtítulos si los pides |
 | «Clonar voz para un guion» | Skill [voz-clon](../.claude/skills/voz-clon/SKILL.md) (en `.claude/skills/`) y después voz-whisper | El autor escucha y valida su voz clonada |
+| «Usa Fish Audio en esta pieza» | Skill [voz-fish](../.claude/skills/voz-fish/SKILL.md): servicio externo, por créditos | Voz elegida y un «sí» por cada gasto |
+| «Esta frase entra tarde / muévela a su escena» | [ajustar_voz.py](../.claude/skills/voz-fish/scripts/ajustar_voz.py), con cualquier voz | El autor escucha la versión nueva |
+| «¿Con qué herramienta hago esto?» / «Hazlo en 3D» | Skill [motion-studio](../.claude/skills/motion-studio/SKILL.md) | Herramienta elegida; instalar exige un «sí» |
 | «Abramos el sketchbook» | [Sketchbook visual](../workflows/sketchbook-visual.md): alternativas, secuencias y cuadros clave en el chat | Diseño elegido; puede quedarse como boceto |
 | «Produzcamos estas secuencias» | [Producción](../workflows/produccion.md) con las skills motion y sonido | Vista previa; render cuando lo solicites |
 | «Trabajen en pareja Gemini y Claude…» | Orquestación dual (Gemini + Claude): `~/.claude/reglas/orquestacion-dual.md`, con `~/.claude/plantillas/encargo.md` y `~/.claude/plantillas/feedback.md` | Dictamen y verificación; tras 2 rondas sin acuerdo, decide el autor |

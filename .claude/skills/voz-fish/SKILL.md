@@ -40,9 +40,10 @@ Revisado el 2026-12-28 en [planes](https://fish.audio/plan/) y [términos](https
    ```
 
    `guion.txt` lleva el texto sin etiquetas; el número es el segundo en que empieza cada tramo en el audio unido. Sale el formato de `06-palabras.json`. Se detiene si una palabra no coincide.
-8. **Ajuste, si hace falta:** [ajustar_voz.py](scripts/ajustar_voz.py) mueve solo los silencios para que las frases caigan en su escena. Pide WAV mono de 16 bits.
+8. **Ajuste, si hace falta:** [ajustar_voz.py](scripts/ajustar_voz.py) mueve solo los silencios para que las frases caigan en su escena. Pide WAV mono de 16 bits; las voces finales de `voz-whisper` salen en 24, así que conviértelas antes.
 
    ```bash
+   ffmpeg -n -i voz-final.wav -ac 1 -c:a pcm_s16le voz.wav
    python -I -B .claude/skills/voz-fish/scripts/ajustar_voz.py voz.wav palabras.json plan.json salida.wav salida.json
    ```
 
