@@ -29,7 +29,8 @@ Abre tu agente en la raíz de este repositorio. Los módulos sirven con cualquie
 
 | Ruta | Contenido |
 |---|---|
-| `.claude/skills/` | `producir`, `cuestionar-guion`, `voz-whisper`, `voz-clon`, `referencias-opus`, `motion`, `sonido`, `humanizer` |
+| `.claude/skills/` | `producir`, `cuestionar-guion`, `voz-whisper`, `voz-clon`, `referencias-opus`, `motion`, `sonido`, `humanizer`, `voz-fish`, `motion-studio` |
+| `ai-motion-studio/` | Guía técnica de terceros, solo de consulta |
 | `.claude/agents/` | `ideas`, `guionista`, `editor-guion`, `director-visual`, `animador`, `master-sonido`, `control-calidad`, `auditor` |
 | `workflows/` | Recorridos por etapa |
 | `plantillas/` | Notas base y [plan.md](plantillas/plan.md) |
@@ -62,4 +63,4 @@ Los agentes miden, pero no escuchan. La aprobación final es de quien ve y oye e
 
 ## Origen y licencia
 
-Parte de las skills de [JustCarlos30/skills-videos-cortos](https://github.com/JustCarlos30/skills-videos-cortos). [MIT](LICENSE). La skill `humanizer` proviene de [blader/humanizer](https://github.com/blader/humanizer) (MIT, [su licencia](.claude/skills/humanizer/LICENSE)).
+Parte de las skills de [JustCarlos30/skills-videos-cortos](https://github.com/JustCarlos30/skills-videos-cortos). [MIT](LICENSE). La skill `humanizer` proviene de [blader/humanizer](https://github.com/blader/humanizer) (MIT, [su licencia](.claude/skills/humanizer/LICENSE)). `ai-motion-studio/` es una copia sin cambios de [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) (MIT, [su licencia](ai-motion-studio/LICENSE)); las herramientas que cataloga tienen licencias propias ([avisos](ai-motion-studio/THIRD_PARTY_NOTICES.md)).

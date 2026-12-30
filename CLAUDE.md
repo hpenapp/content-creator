@@ -6,9 +6,10 @@ Responde en español. Las reglas de conversación y criterio están en @AGENTS.m
 
 | Ruta | Qué hay |
 |---|---|
-| `.claude/skills/` | Cómo se hace cada cosa (`producir` coordina una pieza; `voz-clon`, la voz clonada local) |
+| `.claude/skills/` | Cómo se hace cada cosa (`producir` coordina una pieza; `voz-clon`, la voz clonada local; `voz-fish`, Fish Audio, opcional) |
 | `.claude/agents/` | El equipo que ejecuta tareas delegadas |
 | `workflows/` | Recorridos por etapa |
+| `ai-motion-studio/` | Guía técnica de terceros, solo de consulta, por la skill `motion-studio` (no se modifica) |
 | `plantillas/` | `guion.md`, `sketchbook.md`, `estado.md`, `plan.md` |
 | `scripts/validar_repo.py` | Validador de integridad del repo: `python -I -B scripts/validar_repo.py --estricto` |
 | `piezas/<slug>/` | Notas de cada video; `estado.md` solo con `/producir` (git las ignora; solo piezas/README.md se versiona) |

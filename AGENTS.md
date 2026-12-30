@@ -28,6 +28,9 @@ Al iniciar, lee [docs/plan-largo-plazo.md](docs/plan-largo-plazo.md) y, si exist
 
 Las skills de `.claude/skills/` cubren guion, referencias, voz, motion y sonido; `producir` coordina el recorrido completo y delega en los agentes de `.claude/agents/`. `humanizer` (en `.claude/skills/`) es obligatoria en guiones aún no hechos, antes de la voz, y en textos de publicación con fecha de salida desde 2026-12-16 (Ep. 9+). Si el proyecto de video tiene sus propias instrucciones, léelas y respétalas antes de actuar. No renderices ni publiques por el mero hecho de conversar.
 
+- **Voz:** por defecto, local con `voz-clon`. [voz-fish](.claude/skills/voz-fish/SKILL.md) (Fish Audio, externo y por créditos) es opcional: solo si el autor lo pide para esa pieza, con un «sí» por gasto y los permisos revisados antes de publicar.
+- **Consulta técnica:** [motion-studio](.claude/skills/motion-studio/SKILL.md) da acceso a `ai-motion-studio/`, copia de terceros que no se edita. No cambia el estilo ni el formato de la serie.
+
 ### Salida final de cada episodio
 
 El autor publica con una app externa que lee `out/` en la raíz del repo (git lo ignora). Renderiza ahí directamente, sin copiar desde otra carpeta:
