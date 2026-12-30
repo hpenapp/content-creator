@@ -27,7 +27,7 @@ description: "Consulta técnica en ai-motion-studio/ (copia de terceros) para el
 
 ## Herramientas opcionales
 
-Ninguna viene instalada. Muestra el comando y espera el «sí»; los modelos no van al disco del sistema. Requisitos revisados el 2026-12-29 en la página de cada proyecto.
+Un clon no trae ninguna. Muestra el comando y espera el «sí»; los modelos no van al disco del sistema. Requisitos revisados el 2026-12-29 en la página de cada proyecto.
 
 | Herramienta | Para qué | Comando que se mostraría | Cuidado |
 |---|---|---|---|
@@ -37,6 +37,14 @@ Ninguna viene instalada. Muestra el comando y espera el «sí»; los modelos no 
 | [TRELLIS](https://github.com/microsoft/TRELLIS) | Imagen a modelo 3D | Ninguno por ahora | Pide 16 GB de VRAM y solo está probado en Linux: comprueba el equipo antes de proponerlo |
 | Fish Audio | Voz de un personaje o episodio especial | Skill [voz-fish](../voz-fish/SKILL.md) | Por créditos, con un «sí» por gasto |
 
-Con `rembg` instalado, `ai-motion-studio/pipelines/cutout-and-composite.py <imagen> <salida.png> [fondo]` recorta y compone. Sobrescribe la salida: usa un nombre nuevo. No recortes a personas sin su permiso.
+Recorte con `rembg`, una vez instalado y con `REMBG_HOME` definido (en el equipo del autor, `E:/Archivo/04-Proyectos-Dev/Modelos-IA/rembg`):
+
+```bash
+projects/comun/herramientas/rembg/Scripts/rembg i -m isnet-general-use entrada.png salida-nueva.png
+```
+
+- Indica siempre `-m isnet-general-use` (modelo de [DIS](https://github.com/xuebinqin/DIS), Apache-2.0). Sin `-m` usa `bria-rmbg`: casi 1 GB y de pago para uso comercial. Por eso no uses `cutout-and-composite.py`, que no deja elegir modelo.
+- No uses los modelos que piden una clave (`atlascloud`, `withoutbg`): son servicios externos.
+- Sobrescribe la salida: usa un nombre nuevo. Revisa los bordes a la vista. No recortes a personas sin su permiso.
 
 Antes de adoptar una herramienta, revisa su licencia en los [avisos](../../../ai-motion-studio/THIRD_PARTY_NOTICES.md): algunas son solo para uso no comercial.
